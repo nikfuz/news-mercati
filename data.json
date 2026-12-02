@@ -1,250 +1,253 @@
 {
-  "dateLabel": "domenica 29 novembre 2026",
-  "updatedAt": "08:19",
+  "dateLabel": "mercoledì 2 dicembre 2026",
+  "updatedAt": "08:30",
   "timezone": "Europa/Roma",
   "audience": "Nicola Fuzio",
-  "pageTitle": "Report mercati — 29 novembre 2026",
+  "pageTitle": "Report mercati — 2 dicembre 2026",
   "headlines": [
-    "Weekend ad alto rischio evento per l'apertura di lunedì: oggi riunione online dell'OPEC+, con un accordo di principio per lasciare invariati i target di produzione fino a marzo 2027 e il nodo delle quote 2027; il Brent ha chiuso venerdì a 95,44 $.",
-    "Spagna al voto oggi: sondaggi con il PP di Feijóo davanti al PSOE di Sánchez e Vox intorno al 18%, la via più probabile per la maggioranza di 176 seggi è un'alleanza PP-Vox. Lunedì effetti attesi su Ibex, Bonos e spread periferici, BTP compresi.",
-    "Gas: stoccaggi UE al minimo storico per fine novembre (68,9% al 22/11) mentre torna il freddo, un rischio per il TTF lunedì; PUN di oggi in calo a 203,27 €/MWh. Crypto deboli: BTC intorno a 59.400 $ ed ETH a 1.648 $."
+    "Petrolio: Brent +4,81% a 94,79 $ martedì dopo che, secondo i Pasdaran iraniani, tre petroliere hanno urtato mine nello Stretto di Hormuz; stamattina ancora in lieve rialzo intorno a 95 $.",
+    "Le borse ripartono con l'AI: S&P 500 +0,81%, Nasdaq +1,31%, Milano +1,30% (Saipem +7,89%). Ma il Treasury decennale torna sopra il 5% e il mercato prezza un rialzo Fed il 9 dicembre.",
+    "Morto Warren Buffett a 96 anni (comunicato Berkshire): titolo B −1,1% after hours. In Europa l'inflazione scende al 3,7% ma il mercato prezza al 96% un rialzo BCE a dicembre."
   ],
   "kpis": [
     {
       "label": "S&P 500",
-      "value": "7.297,49",
-      "changePct": 1.6,
-      "changeLabel": "+1,6%",
-      "detail": "Ultima chiusura ven 27/11 (seduta corta), CNBC"
+      "value": "7.404,20",
+      "changePct": 0.81,
+      "changeLabel": "+0,81%",
+      "detail": "Chiusura mar 1/12, CNBC"
     },
     {
       "label": "Nasdaq",
-      "value": "24.129,50",
-      "changePct": 2.31,
-      "changeLabel": "+2,31%",
-      "detail": "Ultima chiusura ven 27/11, CNBC"
+      "value": "24.800,05",
+      "changePct": 1.31,
+      "changeLabel": "+1,31%",
+      "detail": "Chiusura mar 1/12, CNBC"
     },
     {
       "label": "Dow Jones",
-      "value": "50.774,94",
-      "changePct": 1.18,
-      "changeLabel": "+1,18%",
-      "detail": "Ultima chiusura ven 27/11, CNBC"
+      "value": "50.935,33",
+      "changePct": 0.22,
+      "changeLabel": "+0,22%",
+      "detail": "Chiusura mar 1/12, CNBC"
     },
     {
       "label": "FTSE MIB",
-      "value": "49.275,60",
-      "changePct": 1.89,
-      "changeLabel": "+1,89%",
-      "detail": "Ultima chiusura ven 27/11, Borsa Italiana (Radiocor)"
+      "value": "49.936,41",
+      "changePct": 1.3,
+      "changeLabel": "+1,30%",
+      "detail": "Chiusura mar 1/12, Borsa Italiana"
     },
     {
-      "label": "DAX",
-      "value": "25.441,24",
-      "changePct": 0.9,
-      "changeLabel": "+0,9%",
-      "detail": "Ultima chiusura ven 27/11, Sharecast"
-    },
-    {
-      "label": "Stoxx 600",
-      "value": "643,85",
-      "changePct": 1.1,
-      "changeLabel": "+1,1%",
-      "detail": "Ultima chiusura ven 27/11, Sharecast"
-    },
-    {
-      "label": "CAC 40",
-      "value": "8.156,09",
-      "changePct": 0.6,
-      "changeLabel": "+0,6%",
-      "detail": "Ultima chiusura ven 27/11, Sharecast"
+      "label": "Nikkei 225",
+      "value": "60.632,73",
+      "changePct": 0.46,
+      "changeLabel": "+0,46%",
+      "detail": "Chiusura mer 2/12, Nikkei"
     },
     {
       "label": "Spread BTP-Bund",
-      "value": "106 pb",
-      "changePct": 0,
-      "changeLabel": "in calo",
-      "detail": "Ultima chiusura ven 27/11, MilanoFinanza (variazione non quantificata)"
+      "value": "100 pb",
+      "changePct": 0.01,
+      "changeLabel": "in rialzo",
+      "detail": "Chiusura mar 1/12, QuiFinanza (variazione non quantificata)"
+    },
+    {
+      "label": "Treasury 10 anni",
+      "value": "5,06%",
+      "changePct": 0.01,
+      "changeLabel": "+13 pb",
+      "detail": "Ultimo dato mar 1/12 sera, CNBC"
     },
     {
       "label": "Brent",
-      "value": "95,44 $",
-      "changePct": -1.2,
-      "changeLabel": "−1,2%",
-      "detail": "Ultimo settlement ven 27/11, +3% in settimana, CNBC"
+      "value": "94,79 $",
+      "changePct": 4.81,
+      "changeLabel": "+4,81%",
+      "detail": "Settlement mar 1/12, CNBC; ~95,00 $ alle 03:12 ora di Roma"
     },
     {
       "label": "WTI",
-      "value": "83,08 $",
-      "changePct": -1,
-      "changeLabel": "≈−1%",
-      "detail": "Ultimo settlement ven 27/11 vs mercoledì, CNBC"
+      "value": "86,41 $",
+      "changePct": 4.87,
+      "changeLabel": "+4,87%",
+      "detail": "Settlement mar 1/12, CNBC"
     },
     {
       "label": "TTF",
-      "value": "83,20 €/MWh",
-      "changePct": -5.27,
-      "changeLabel": "−5,27%",
-      "detail": "Ultimo settlement ICE Endex ven 27/11 (−4,63 €), Agroprices"
+      "value": "83,74 €/MWh",
+      "changePct": -2.4,
+      "changeLabel": "−2,4%",
+      "detail": "Chiusura mar 1/12, front-month, Yahoo Finance"
     },
     {
       "label": "PUN",
-      "value": "203,27 €/MWh",
-      "changePct": -7.87,
-      "changeLabel": "−7,87%",
-      "detail": "Domenica 29/11, GME via A4Energie"
+      "value": "261,15 €/MWh",
+      "changePct": 0.01,
+      "changeLabel": "+17 €/MWh circa",
+      "detail": "Media mer 2/12 (GME via Bolin), +0,017 €/kWh su ieri"
     },
     {
       "label": "Bitcoin",
-      "value": "≈59.427 $",
-      "changePct": -0.74,
-      "changeLabel": "−0,74%",
-      "detail": "08:13 del 29/11, 24 ore, Exa markets (non chiusura ufficiale)"
+      "value": "59.786,65 $",
+      "changePct": -1.38,
+      "changeLabel": "−1,38%",
+      "detail": "Ore 08:03 ora di Roma, Yahoo Finance (24h)"
     },
     {
       "label": "Ethereum",
-      "value": "≈1.648 $",
-      "changePct": -0.75,
-      "changeLabel": "−0,75%",
-      "detail": "Mattina 29/11, 24 ore, Exa markets (non chiusura ufficiale)"
+      "value": "~1.667 $",
+      "changePct": 0,
+      "changeLabel": "var. n.d.",
+      "detail": "Mattina 2/12, Investing.com (variazione non disponibile)"
     }
   ],
   "indexMoves": [
     {
       "label": "Nasdaq",
-      "value": 2.31,
-      "display": "+2,31%"
+      "value": 1.31,
+      "display": "+1,31%"
     },
     {
       "label": "FTSE MIB",
-      "value": 1.89,
-      "display": "+1,89%"
+      "value": 1.3,
+      "display": "+1,30%"
     },
     {
-      "label": "S&P 500",
-      "value": 1.6,
-      "display": "+1,6%"
-    },
-    {
-      "label": "Dow Jones",
-      "value": 1.18,
-      "display": "+1,18%"
-    },
-    {
-      "label": "Stoxx 600",
-      "value": 1.1,
-      "display": "+1,1%"
-    },
-    {
-      "label": "DAX",
-      "value": 0.9,
-      "display": "+0,9%"
+      "label": "FTSE 100",
+      "value": 0.84,
+      "display": "+0,84%"
     },
     {
       "label": "CAC 40",
-      "value": 0.6,
-      "display": "+0,6%"
+      "value": 0.83,
+      "display": "+0,83%"
     },
     {
-      "label": "Anthropic",
-      "value": 10.9,
-      "display": "quasi +11%"
+      "label": "S&P 500",
+      "value": 0.81,
+      "display": "+0,81%"
     },
     {
-      "label": "TTF",
-      "value": -5.27,
-      "display": "−5,27%"
+      "label": "DAX",
+      "value": 0.78,
+      "display": "+0,78%"
     },
     {
-      "label": "Brent",
-      "value": -1.2,
-      "display": "−1,2%"
+      "label": "Nikkei 225",
+      "value": 0.46,
+      "display": "+0,46%"
+    },
+    {
+      "label": "Dow Jones",
+      "value": 0.22,
+      "display": "+0,22%"
+    },
+    {
+      "label": "AMD",
+      "value": 8,
+      "display": "+8% circa"
+    },
+    {
+      "label": "Palantir",
+      "value": 7,
+      "display": "+7% circa"
+    },
+    {
+      "label": "Micron",
+      "value": 6,
+      "display": "+6% circa"
+    },
+    {
+      "label": "Broadcom",
+      "value": 5,
+      "display": "+5% circa"
+    },
+    {
+      "label": "Nvidia",
+      "value": 3,
+      "display": "+3% circa"
     },
     {
       "label": "WTI",
-      "value": -1,
-      "display": "≈−1%"
+      "value": 4.87,
+      "display": "+4,87%"
+    },
+    {
+      "label": "Brent",
+      "value": 4.81,
+      "display": "+4,81%"
+    },
+    {
+      "label": "TTF",
+      "value": -2.4,
+      "display": "−2,4%"
     },
     {
       "label": "Bitcoin",
-      "value": -0.74,
-      "display": "−0,74%"
-    },
-    {
-      "label": "Ethereum",
-      "value": -0.75,
-      "display": "−0,75%"
+      "value": -1.38,
+      "display": "−1,38% (24h)"
     }
   ],
   "italianMovers": [
     {
-      "label": "Fincantieri",
-      "value": 5.72,
-      "display": "+5,72%"
-    },
-    {
-      "label": "Unicredit",
-      "value": 4.27,
-      "display": "+4,27%"
-    },
-    {
-      "label": "STMicroelectronics",
-      "value": 3.91,
-      "display": "+3,91%"
-    },
-    {
       "label": "Saipem",
-      "value": 3.8,
-      "display": "+3,8%"
+      "value": 7.89,
+      "display": "+7,89%"
     },
     {
-      "label": "Campari",
-      "value": -0.03,
-      "display": "−0,03%"
+      "label": "Amplifon",
+      "value": 3.74,
+      "display": "+3,74%"
     },
     {
-      "label": "Pirelli",
-      "value": -0.32,
-      "display": "−0,32%"
+      "label": "Tenaris",
+      "value": 3.33,
+      "display": "+3,33%"
+    },
+    {
+      "label": "Technoprobe",
+      "value": 3.24,
+      "display": "+3,24%"
+    },
+    {
+      "label": "Lottomatica",
+      "value": -1.14,
+      "display": "−1,14%"
+    },
+    {
+      "label": "Ferrari",
+      "value": -1.14,
+      "display": "−1,14%"
+    },
+    {
+      "label": "Brunello Cucinelli",
+      "value": -1.56,
+      "display": "−1,56%"
     }
   ],
   "etfFlows": [
     {
-      "label": "ETF BTC USA, 24/11",
-      "value": -231.56,
-      "display": "−231,6 mln $"
-    },
-    {
-      "label": "ETF BTC USA, 25/11",
-      "value": -453,
-      "display": "−453,0 mln $"
-    },
-    {
-      "label": "ETF BTC USA, 27/11",
-      "value": -389.03,
-      "display": "−389,0 mln $"
+      "label": "ETF BTC USA, 1/12",
+      "value": -314.4,
+      "display": "−314,4 mln $"
     }
   ],
   "punZones": [
     {
-      "label": "PUN 26/11",
-      "value": 277.41,
-      "display": "277,41 €/MWh"
+      "label": "Media novembre",
+      "value": 248.85,
+      "display": "248,85 €/MWh"
     },
     {
-      "label": "PUN 27/11",
-      "value": 287.64,
-      "display": "287,64 €/MWh"
+      "label": "Media dicembre (1-2/12)",
+      "value": 252.77,
+      "display": "252,77 €/MWh"
     },
     {
-      "label": "PUN 28/11",
-      "value": 220.64,
-      "display": "220,64 €/MWh"
-    },
-    {
-      "label": "PUN 29/11",
-      "value": 203.27,
-      "display": "203,27 €/MWh"
+      "label": "PUN 2/12",
+      "value": 261.15,
+      "display": "261,15 €/MWh"
     }
   ],
   "news": [
@@ -253,360 +256,414 @@
       "sectors": [
         "azionario"
       ],
-      "title": "Wall Street: ultima chiusura, miglior settimana da oltre un anno",
-      "summary": "Venerdì (chiusura anticipata alle 13 ET) S&P 500 +1,6% a 7.297,49, Nasdaq +2,31% a 24.129,50, Dow +1,18% a 50.774,94. In settimana S&P 500 +5,6% (miglior settimana da aprile 2025), Dow migliore da ottobre 2022, Nasdaq oltre +6%.",
-      "why": "Il rimbalzo dei titoli AI è avvenuto su volumi ridotti da festività: lunedì è il primo test vero, con il voto spagnolo e l'OPEC+ in mezzo.",
+      "title": "Wall Street apre dicembre in rialzo trainata dall'AI",
+      "summary": "Martedì S&P 500 +0,81% a 7.404,20, Nasdaq +1,31% a 24.800,05, Dow +0,22% a 50.935,33. A novembre l'S&P 500 aveva perso il 3,1%, peggior novembre dal 2008.",
+      "why": "Rimbalzo fragile: il decennale USA sopra il 5% e una Fed restrittiva limitano lo spazio di recupero per i titoli growth.",
       "sources": [
         {
-          "title": "Dow rallies nearly 600 points to close out best week since 2022",
-          "href": "https://www.cnbc.com/2026/11/26/stock-market-today-live-updates.html",
+          "title": "S&P 500, Nasdaq climb as AI trade surges to begin December trading",
+          "href": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html",
           "site": "CNBC"
         },
         {
-          "title": "How major US stock indexes fared Friday 11/27/2026",
-          "href": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-04dab6079cf7f3dfe7285a3cc1f240a2",
+          "title": "How major US stock indexes fared Tuesday 12/1/2026",
+          "href": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-75aba9fb5759b3e8046092cf4f69f3f3",
           "site": "AP"
         }
       ]
     },
     {
-      "id": "goldman-cta",
+      "id": "fed-treasury",
       "sectors": [
         "azionario"
       ],
-      "title": "Goldman: fino a 100 mld $ di vendite sistematiche in settimana",
-      "summary": "Secondo il trading desk di Goldman Sachs i fondi macro sistematici, dopo circa 70 mld $ di vendite di azioni globali la settimana scorsa, potrebbero venderne altri 100 mld $ in questa; nello scenario base i flussi diventano modesti riacquisti a inizio dicembre.",
-      "why": "Vendite meccaniche possono frenare il rimbalzo del Black Friday nelle prime sedute della settimana, indipendentemente dalle notizie.",
+      "title": "Treasury 10 anni sopra il 5%, il mercato prezza un rialzo Fed",
+      "summary": "Il rendimento decennale è salito di oltre 13 pb al 5,06% dopo ISM manifatturiero a 55,4 e offerte di lavoro JOLTS a 7,739 milioni (massimo da maggio 2024). Per la riunione Fed del 9 dicembre è prezzato un rialzo di 25 pb all'88-96%, con probabilità intorno al 10% per 50 pb.",
+      "why": "Costo del capitale più alto pesa su valutazioni, immobiliare e finanziamento di progetti infrastrutturali ed energetici.",
       "sources": [
         {
-          "title": "Stocks are poised for a Friday jump — right into a $100 billion wave of automated selling",
-          "href": "https://www.marketwatch.com/story/stocks-are-poised-for-a-friday-jump-right-into-a-100-billion-wave-of-automated-selling-goldman-sachs-warns-aba6440f",
-          "site": "MarketWatch"
+          "title": "10-year Treasury yield moves back above 5%",
+          "href": "https://www.cnbc.com/2026/12/01/treasury-yields-bonds-fed.html",
+          "site": "CNBC"
         },
         {
-          "title": "Goldman Sachs warned of $100 billion in automated stock selling",
-          "href": "https://qz.com/goldman-sachs-automated-selling-100-billion-stocks-112726",
-          "site": "Quartz"
+          "title": "US 10-year yield tops 5% as odds of a 50 bp Fed hike rise",
+          "href": "https://investinglive.com/stocks/us-10-year-yield-tops-5-as-odds-of-a-50-bp-fed-hike-rise-to-11-1-european-stocks-close-higher/",
+          "site": "investingLive"
         }
       ]
     },
     {
-      "id": "spagna",
-      "sectors": [
-        "azionario"
-      ],
-      "title": "Spagna alle urne: possibile maggioranza PP-Vox",
-      "summary": "Elezioni anticipate oggi per tutti i 350 seggi del Congresso: sondaggi con il PP intorno al 31%, il PSOE vicino al 30% e Vox intorno al 18%. Risultati in serata.",
-      "why": "Un cambio di governo o uno stallo possono muovere lunedì Ibex, Bonos e, per contagio, lo spread BTP-Bund (106 pb venerdì).",
-      "sources": [
-        {
-          "title": "Spain general election 2026: polls, Sanchez vs Feijoo and what happens next",
-          "href": "https://www.reuters.com/3fec1b0a85a0/world/europe/spains-snap-election-why-it-matters-who-might-win-2026-11-26/",
-          "site": "Reuters"
-        },
-        {
-          "title": "Live results: Spain 2026 General Election",
-          "href": "https://www.reuters.com/graphics/SPAIN-ELECTION/RESULTS/gkplygylbvb/",
-          "site": "Reuters"
-        }
-      ]
-    },
-    {
-      "id": "fed",
+      "id": "milano",
       "sectors": [
         "azionario",
-        "crypto"
+        "energia"
       ],
-      "title": "Fed: rialzo del 9 dicembre quasi del tutto prezzato",
-      "summary": "Al 27/11 il mercato prezzava al 99,2% un rialzo di 25 pb alla riunione dell'8-9 dicembre; venerdì 4/12 il payroll di novembre, consenso circa 90.000 posti e disoccupazione al 4,1%.",
-      "why": "Un payroll molto forte potrebbe riaprire l'ipotesi di 50 pb; per azioni e crypto conta soprattutto la guida su gennaio.",
+      "title": "Milano migliore d'Europa: +1,30%, Saipem +7,89%",
+      "summary": "FTSE MIB a 49.936,41. Saipem spinta dal via libera dell'antitrust australiano alla fusione con Subsea7 e dal gas; bene Amplifon, Tenaris e Technoprobe, deboli lusso e Ferrari. DAX +0,78%, CAC +0,83%, FTSE 100 +0,84%. Spread BTP-Bund risalito a 100 pb.",
+      "why": "Energetici e servizi oil sostengono Piazza Affari; lo spread in risalita riflette petrolio e attese su tassi BCE.",
       "sources": [
         {
-          "title": "Fed's December Rate Hike Is Priced In, but January Remains Uncertain",
-          "href": "https://www.investing.com/analysis/feds-december-rate-hike-is-priced-in-but-january-remains-uncertain-200692473",
-          "site": "Investing.com"
-        }
-      ]
-    },
-    {
-      "id": "nvidia-export",
-      "sectors": [
-        "tech"
-      ],
-      "title": "Nvidia: rack Blackwell in documenti di prestito a Shanghai",
-      "summary": "Secondo Bloomberg, Shanghai Shuoyao ha dato in garanzia un rack GB300 NVL72 (72 chip Blackwell Ultra) per un prestito da 96 mln di yuan, in un sito collegato ad Alice Huang; il CEO Jensen Huang è stato reintegrato dal board il 22/11.",
-      "why": "Riapre il rischio di controlli più severi sull'export di chip AI verso la Cina, il principale fattore di volatilità per Nvidia (−27% a novembre).",
-      "sources": [
-        {
-          "title": "Nvidia Blackwell Tech Used at China Site Tied to Alice Huang",
-          "href": "https://www.bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang",
-          "site": "Bloomberg"
+          "title": "La Borsa del 1° dicembre, Milano chiude a +1,30%, vola Saipem",
+          "href": "https://quifinanza.it/dirette/borsa-ultime-notizie-1-dicembre-2026/1026369/",
+          "site": "QuiFinanza"
         },
         {
-          "title": "NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director",
-          "href": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
-          "site": "NVIDIA"
+          "title": "Indice FTSE MIB",
+          "href": "https://www.borsaitaliana.it/borsa/azioni/ftse-mib/lista.html",
+          "site": "Borsa Italiana"
         }
       ]
     },
     {
-      "id": "google-spacex",
+      "id": "bce-inflazione",
       "sectors": [
-        "tech"
+        "azionario",
+        "energia"
       ],
-      "title": "Musk: Google vuole più capacità di calcolo da SpaceX",
-      "summary": "Sabato Musk ha scritto su X che Google è interessata ad affittare altra capacità di calcolo da SpaceX, senza dettagli; il contratto in essere vale 920 mln $ al mese da ottobre 2026 a giugno 2029 (circa 110.000 GPU Nvidia).",
-      "why": "Conferma la fame di capacità di calcolo degli hyperscaler: domanda di data center ed energia resta alta anche dopo la correzione dei titoli AI. Dichiarazione non confermata da Google.",
+      "title": "Eurozona: inflazione al 3,7%, ma rialzo BCE quasi certo",
+      "summary": "A novembre inflazione al 3,7% (da 4,0%, attese 3,9%), core al 2,4%; l'inflazione energetica resta al 18,1%. I mercati prezzano circa al 96% un nuovo rialzo BCE a dicembre, dopo quelli di giugno e settembre (tasso al 2,5%).",
+      "why": "L'energia resta il motore dell'inflazione europea: tassi più alti incidono su mutui, BTP e costo del debito delle DevCo.",
       "sources": [
         {
-          "title": "Musk says Google wants to rent more computing capacity from SpaceX",
-          "href": "https://www.cnbc.com/2026/11/28/musk-says-google-wants-to-rent-more-computing-capacity-from-spacex.html",
+          "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
+          "href": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
           "site": "CNBC"
         }
       ]
     },
     {
-      "id": "openai-apple",
+      "id": "buffett",
+      "sectors": [
+        "azionario"
+      ],
+      "title": "Morto Warren Buffett a 96 anni",
+      "summary": "Berkshire Hathaway ha annunciato la scomparsa del presidente emerito. Il titolo B ha perso circa l'1,1% nel dopo borsa (da 573,72 $ a circa 567,50 $); reazione dei mercati asiatici limitata.",
+      "why": "Possibile volatilità su Berkshire e sul cosiddetto 'premio Buffett'; nessun cambio operativo immediato annunciato.",
+      "sources": [
+        {
+          "title": "Berkshire Hathaway Announces the Passing of Warren E. Buffett",
+          "href": "https://www.berkshirehathaway.com/dec0126.pdf",
+          "site": "Berkshire Hathaway"
+        },
+        {
+          "title": "Warren Buffett Dead at 96: Will the Berkshire Hathaway Premium Now Fade?",
+          "href": "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-dead-96-berkshire-005509928.html",
+          "site": "Yahoo Finance"
+        }
+      ]
+    },
+    {
+      "id": "asia",
+      "sectors": [
+        "azionario",
+        "tech"
+      ],
+      "title": "Asia in rialzo con il recupero dei chip",
+      "summary": "Nikkei chiuso a 60.632,73 (+0,46%), dopo un massimo intraday di 61.764. Kospi oltre +3% e Taiwan +2,3% in apertura, dopo un novembre da circa −9% ciascuno. Dollaro in rialzo con i rendimenti USA.",
+      "why": "I listini più esposti alla filiera AI restano il termometro del sentiment sui semiconduttori.",
+      "sources": [
+        {
+          "title": "日経平均大引け 5日続伸 276円高の6万0632円",
+          "href": "https://www.nikkei.com/article/DGXZQOFL0261R0S6A201C2000000/",
+          "site": "Nikkei"
+        },
+        {
+          "title": "Asian stocks rally as Kospi jumps 3%; dollar, US yields climb on Fed bets",
+          "href": "https://www.business-standard.com/markets/news/asian-stocks-rally-as-kospi-jumps-3-dollar-us-yields-climb-on-fed-bets-126120200117_1.html",
+          "site": "Reuters via Business Standard"
+        }
+      ]
+    },
+    {
+      "id": "nvidia",
       "sectors": [
         "tech"
       ],
-      "title": "OpenAI fa causa ad Apple su segreti industriali",
-      "summary": "Il 27/11 OpenAI ha depositato controricorsi in California accusando Apple di aver sottratto segreti tramite un ex dipendente e di aver fatto pressione sui fornitori hardware; Apple respinge le accuse.",
-      "why": "Lo scontro sui piani hardware di OpenAI tocca la catena dei fornitori Apple e i rapporti tra big tech nell'AI di consumo.",
+      "title": "Nvidia +3%: Huang al Congresso, Trump ipotizza una quota pubblica",
+      "summary": "Il CEO Jensen Huang ha concluso un'audizione a porte chiuse di circa 12 ore alla Camera su controlli all'export e rapporti con Alice Huang; i deputati si sono detti insoddisfatti. Giovedì audizione pubblica al Senato (Banking). Semafor riferisce che Trump valuta seriamente una partecipazione pubblica in Nvidia.",
+      "why": "Il caso ha fatto perdere a Nvidia il 25% a novembre: governance e regole export restano il rischio principale sul trade AI.",
       "sources": [
         {
-          "title": "OpenAI countersues Apple for stealing trade secrets",
-          "href": "https://www.reuters.com/5f374b32b07b/technology/openai-countersues-apple-stealing-trade-secrets-ft-reports-2026-11-27/",
+          "title": "S&P 500, Nasdaq climb as AI trade surges to begin December trading",
+          "href": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html",
+          "site": "CNBC"
+        },
+        {
+          "title": "Nvidia's Jensen Huang wraps marathon 12-hour interview, but leaves lawmakers frustrated",
+          "href": "https://apnews.com/article/nvidia-jensen-huang-alice-huang-trump-congress-2bce623a6511e031b82aa4da7e511f7e",
+          "site": "AP"
+        },
+        {
+          "title": "Trump serious about Nvidia stake as White House monitors Huang",
+          "href": "https://www.semafor.com/article/12/01/2026/trump-serious-about-nvidia-stake-as-white-house-monitors-huang",
+          "site": "Semafor"
+        }
+      ]
+    },
+    {
+      "id": "chip-rally",
+      "sectors": [
+        "tech"
+      ],
+      "title": "Rally dei chip e del software AI",
+      "summary": "AMD +8%, Broadcom +5%, Micron +6% circa, Palantir +7%, Meta +2%, Anthropic +4% (massimo intraday 112,34 $). Cerebras +19% dopo una partnership pluriennale con Nvidia sull'inferenza.",
+      "why": "Rotazione di ritorno sull'AI dopo un novembre debole; la partnership Nvidia-Cerebras sposta la competizione sull'inferenza.",
+      "sources": [
+        {
+          "title": "S&P 500, Nasdaq climb as AI trade surges to begin December trading",
+          "href": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html",
+          "site": "CNBC"
+        },
+        {
+          "title": "Cerebras stock soars on Nvidia AI inference partnership",
+          "href": "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html",
+          "site": "CNBC"
+        }
+      ]
+    },
+    {
+      "id": "vera-rubin",
+      "sectors": [
+        "tech",
+        "energia"
+      ],
+      "title": "Vera Rubin: disponibile su AWS e in versione spaziale con SpaceX",
+      "summary": "Nvidia ha lanciato Vera Rubin NVL72 per data center orbitali con SpaceX, e AWS ha reso disponibili le istanze EC2 P7 con Vera Rubin. Bloom Energy +17,8% dopo che Bloomberg ha riportato l'uso delle sue fuel cell (circa 4,3 GW) per un supercalcolo SpaceX in Texas.",
+      "why": "La domanda di energia dedicata ai data center continua a crescere: tema chiave per chi sviluppa siti e generazione on-site.",
+      "sources": [
+        {
+          "title": "NVIDIA Launches Vera Rubin NVL72 Space Computing Platform in Partnership With SpaceX",
+          "href": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+          "site": "NVIDIA Newsroom"
+        },
+        {
+          "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2",
+          "href": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+          "site": "NVIDIA Blog"
+        },
+        {
+          "title": "S&P 500, Nasdaq climb as AI trade surges to begin December trading",
+          "href": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html",
+          "site": "CNBC"
+        }
+      ]
+    },
+    {
+      "id": "hormuz",
+      "sectors": [
+        "energia"
+      ],
+      "title": "Hormuz: petroliere sulle mine, Brent a ~95 $",
+      "summary": "Secondo i Pasdaran, tre petroliere hanno urtato mine uscendo dallo Stretto su una rotta 'non autorizzata'. Brent +4,81% a 94,79 $, WTI +4,87% a 86,41 $; stamattina Brent a 95,00 $ (+0,22%) alle 03:12 ora di Roma. Dati API: scorte USA di greggio in calo.",
+      "why": "Rischio offerta sul Golfo tiene alti petrolio e inflazione energetica europea, con riflessi su spread e bollette.",
+      "sources": [
+        {
+          "title": "Oil prices extend gains on shipping attacks in Strait of Hormuz",
+          "href": "https://www.cnbc.com/2026/12/02/oil-price-shipping-hormuz-wti-brent.html",
+          "site": "CNBC"
+        },
+        {
+          "title": "S&P 500, Nasdaq climb as AI trade surges to begin December trading",
+          "href": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html",
+          "site": "CNBC"
+        }
+      ]
+    },
+    {
+      "id": "opec",
+      "sectors": [
+        "energia"
+      ],
+      "title": "OPEC+: target invariati, decisione sulle quote 2027 rinviata a giugno",
+      "summary": "Il 29/11 l'OPEC+ ha confermato i target di produzione anche per il 1° trimestre 2027, rinviando le baseline di capacità 2027: consultazioni entro marzo, decisione a giugno 2027 o prima se necessario. Exxon prevede 5 mln bep/g di produzione upstream nel 2027.",
+      "why": "Nessuna nuova offerta OPEC+ a breve: il prezzo resta guidato dal rischio geopolitico.",
+      "sources": [
+        {
+          "title": "OPEC+ fails to make progress on key 2027 decisions as rifts emerge",
+          "href": "https://www.reuters.com/5f374b32b07b/business/energy/opec-set-keep-oil-output-unchanged-iran-war-capacity-rifts-persist-2026-11-29/",
           "site": "Reuters"
         },
         {
-          "title": "OpenAI's new countersuit accuses Apple of 'unlawfully pressuring vendors'",
-          "href": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-          "site": "TechCrunch"
+          "title": "Oil prices extend gains on shipping attacks in Strait of Hormuz",
+          "href": "https://www.cnbc.com/2026/12/02/oil-price-shipping-hormuz-wti-brent.html",
+          "site": "CNBC"
         }
       ]
     },
     {
-      "id": "anthropic",
+      "id": "gas-pun",
       "sectors": [
+        "energia"
+      ],
+      "title": "Gas e luce: TTF in calo, PUN in salita a 261 €/MWh",
+      "summary": "TTF front-month chiuso a 83,74 €/MWh (−2,4%) il 1/12. PUN di oggi 261,15 €/MWh, circa +17 €/MWh su ieri; media di novembre 248,85 €/MWh.",
+      "why": "Prezzi elettrici italiani elevati sostengono i ricavi delle rinnovabili merchant ma pesano su consumatori energivori e data center.",
+      "sources": [
+        {
+          "title": "Dutch TTF Natural Gas (TTF=F) historical prices",
+          "href": "https://uk.finance.yahoo.com/quote/TTF%3DF/history/",
+          "site": "Yahoo Finance"
+        },
+        {
+          "title": "PUN oggi: il prezzo dell'elettricità ora per ora",
+          "href": "https://bolin.it/en/pun-oggi",
+          "site": "Bolin (dati GME)"
+        }
+      ]
+    },
+    {
+      "id": "datacenter-ue",
+      "sectors": [
+        "energia",
         "tech"
       ],
-      "title": "Anthropic torna sopra il prezzo di IPO",
-      "summary": "Venerdì il titolo ha chiuso a 91,88 $ (+10,98%), sopra gli 83 $ dell'IPO, dopo una prima settimana volatile al Nasdaq.",
-      "why": "È il termometro del sentiment sull'AI dopo la correzione di novembre.",
+      "title": "Data center UE: rapporto stima 73 mld € di costi energetici extra",
+      "summary": "Secondo Beyond Fossil Fuels, triplicare la capacità dei data center UE come previsto dalla Commissione (Cloud and AI Development Act) potrebbe costare 73 mld € in energia e quasi 29 mld € di reti nel 2027-2032. In Italia stime di 1,7-1,9 GW al 2030.",
+      "why": "Cresce la pressione politica su allacci e costi di rete: favoriti i progetti con generazione rinnovabile vicina e flessibilità.",
       "sources": [
         {
-          "title": "Stock Market Today, Nov. 27: Anthropic Jumps 11%",
-          "href": "https://www.fool.com/coverage/stock-market-today/2026/11/27/stock-market-today-nov-27-anthropic-jumps-11-reclaiming-its-usd83-ipo-price-as-wall-street-rallies/",
-          "site": "Motley Fool"
+          "title": "Espansione dei data center in Europa potrebbe richiedere energia elettrica quanto l'intera Spagna",
+          "href": "https://it.euronews.com/2026/12/02/espansione-dei-data-center-in-europa-potrebbe-richiedere-energia-elettrica-quanto-lintera",
+          "site": "Euronews"
         },
         {
-          "title": "Anthropic Shares Rise Above IPO Price After Volatile First Week on Nasdaq",
-          "href": "https://www.bloomberg.com/news/articles/2026-11-27/anthropic-shares-jump-after-volatile-first-week-since-record-ipo",
-          "site": "Bloomberg"
+          "title": "Data center: l'Italia può triplicare la capacità entro il 2030",
+          "href": "https://www.channeltech.it/2026/12/01/data-center-litalia-puo-triplicare-la-capacita-entro-il-2030/",
+          "site": "ChannelTech"
         }
       ]
     },
     {
-      "id": "brent-opec",
+      "id": "fer-x",
       "sectors": [
         "energia"
       ],
-      "title": "OPEC+ oggi: target invariati fino a marzo 2027 e nodo quote 2027",
-      "summary": "La riunione online di oggi deve formalizzare l'accordo di principio per mantenere i target attuali nel 1° trimestre 2027 e discutere le baseline 2027, basate su una revisione indipendente della capacità (DeGolyer and MacNaughton), con disaccordi sull'Iraq.",
-      "why": "La conferma è attesa; una sorpresa sulle quote 2027 muoverebbe Brent (95,44 $ venerdì) e quindi inflazione e costi energetici europei.",
+      "title": "FER X: primo bando definitivo atteso a dicembre",
+      "summary": "Il GSE ha aggiornato le regole operative del FER X definitivo (decreto direttoriale dell'11 novembre) per impianti rinnovabili oltre 1 MW, con requisiti NZIA; la data di apertura del bando sarà comunicata dal GSE.",
+      "why": "Finestra rilevante per fotovoltaico ed eolico in Puglia: prepararsi su autorizzazioni e requisiti NZIA.",
       "sources": [
         {
-          "title": "OPEC+ Agrees in Principle to Keep Oil Targets Through March 2027",
-          "href": "https://econotimes.com/OPEC-Agrees-in-Principle-to-Keep-Oil-Targets-Through-March-2027-1781027",
-          "site": "EconoTimes"
+          "title": "Energia rinnovabile, bando FER X a dicembre 2026: le nuove regole",
+          "href": "https://www.money.it/energia-rinnovabile-bando-fer-x-dicembre-2026-quali-nuove-regole",
+          "site": "Money.it"
         },
         {
-          "title": "How Opec+ will decide how much oil its members can pump in 2027",
-          "href": "https://enterpriseam.com/ksa/2026/11/29/how-opec-will-decide-how-much-oil-its-members-can-pump-in-2027/",
-          "site": "EnterpriseAM"
+          "title": "FER X definitivo, aggiornate le regole operative",
+          "href": "https://www.gse.it/servizi-per-te/news/fer-x-definitivo-aggiornate-le-regole-operative1",
+          "site": "GSE"
         }
       ]
     },
     {
-      "id": "stoccaggi",
-      "sectors": [
-        "energia"
-      ],
-      "title": "Stoccaggi gas UE al minimo storico per fine novembre",
-      "summary": "Il 22/11 gli stoccaggi UE erano al 68,9% (780,3 TWh), contro il 79,1% di un anno prima e il precedente minimo del 71,9% (2021); prelievi in aumento con il ritorno del freddo. L'IEA avverte che la tensione può durare fino al 2027.",
-      "why": "Riserve basse e freddo sostengono TTF e PSV, quindi il prezzo dell'elettricità in Italia per l'inverno e il riempimento dell'estate 2027.",
-      "sources": [
-        {
-          "title": "EU gas stores sink to record low for late November as the cold returns",
-          "href": "https://www.intellinews.com/eu-gas-stores-sink-to-record-low-for-late-november-as-the-cold-returns-intellinews-lambda-487952/",
-          "site": "bne IntelliNews"
-        },
-        {
-          "title": "Low storage buffers in Europe could prolong global gas market tightness well into 2027",
-          "href": "https://www.iea.org/news/low-storage-buffers-in-europe-could-prolong-global-gas-market-tightness-well-into-2027",
-          "site": "IEA"
-        }
-      ]
-    },
-    {
-      "id": "pun",
-      "sectors": [
-        "energia"
-      ],
-      "title": "PUN in calo a 203,27 €/MWh, PSV a 0,879 €/Smc",
-      "summary": "Il PUN di domenica 29/11 è 203,27 €/MWh (−7,87% su sabato); il PSV scende a 0,87926 €/Smc (−1,09%). La media parziale di novembre è 249,10 €/MWh.",
-      "why": "Il calo festivo non cambia il quadro: novembre resta il mese più caro dell'anno, un dato rilevante per PPA e costi dei data center. Prezzi zonali Sud non verificati.",
-      "sources": [
-        {
-          "title": "PUN luce e PSV gas: prezzi all'ingrosso aggiornati oggi",
-          "href": "https://www.a4energie.it/pun-luce-e-psv-gas-prezzi-allingrosso-aggiornati/",
-          "site": "A4Energie (dati GME)"
-        }
-      ]
-    },
-    {
-      "id": "ucraina",
-      "sectors": [
-        "energia"
-      ],
-      "title": "Ucraina: nessuna svolta ad Abu Dhabi, nuovi colloqui a inizio dicembre",
-      "summary": "I colloqui mediati dagli USA non hanno prodotto un cessate il fuoco; accordo di principio solo su un ampio scambio di prigionieri. Restano aperti Donbas e garanzie di sicurezza.",
-      "why": "Senza pace non rientra il premio di rischio su gas e petrolio europei.",
-      "sources": [
-        {
-          "title": "Talking While Striking: The Russia–Ukraine War at the End of November 2026",
-          "href": "https://www.rcsgs.org/publications/research/talking-while-striking-russia-ukraine-war-november-2026",
-          "site": "RCSGS"
-        },
-        {
-          "title": "This top Ukrainian commander calls withdrawal from Donbas 'unacceptable'",
-          "href": "https://www.washingtonpost.com/world/2026/11/28/this-top-ukrainian-commander-calls-withdrawal-donbas-unacceptable-hes-not-alone/",
-          "site": "Washington Post"
-        }
-      ]
-    },
-    {
-      "id": "btc",
+      "id": "wlfi",
       "sectors": [
         "crypto"
       ],
-      "title": "BTC intorno a 59.400 $, sentiment in paura estrema",
-      "summary": "Alle 08:13 BTC era a 59.426,73 $ (−0,74% in 24 ore); oltre −20% nel mese di novembre e chiusura settimanale stasera.",
-      "why": "Sotto i 60.000 $ manca un catalizzatore: il sentiment resta legato a flussi ETF e Fed.",
+      "title": "Crisi World Liberty/Dolomite: 105 mln $ bloccati, mercato regge",
+      "summary": "Il crollo del token WLFI nel weekend ha prosciugato il pool di prestito Dolomite: circa 105 mln $ in USD1 bloccati (circa 82 mln ancora fermi secondo Bitquery), USD1 brevemente sotto 1 $. Martedì BTC +4% sopra 60.000 $, Strategy +7%, Coinbase in rialzo.",
+      "why": "Rischio reputazionale e regolatorio per le stablecoin legate a Trump, ma contagio finora contenuto.",
       "sources": [
         {
-          "title": "BTC price",
-          "href": "https://exa.ai/library/markets/crypto/BTC",
-          "site": "Exa markets"
-        }
-      ]
-    },
-    {
-      "id": "eth",
-      "sectors": [
-        "crypto"
-      ],
-      "title": "ETH a 1.648 $",
-      "summary": "ETH a circa 1.648 $ (−0,75% in 24 ore), in linea con BTC.",
-      "why": "Nessun segnale di rotazione verso le altcoin: la debolezza è generalizzata.",
-      "sources": [
-        {
-          "title": "ETH price",
-          "href": "https://exa.ai/library/markets/crypto/ETH",
-          "site": "Exa markets"
-        }
-      ]
-    },
-    {
-      "id": "etf",
-      "sectors": [
-        "crypto"
-      ],
-      "title": "ETF bitcoin USA: ottavo giorno di deflussi",
-      "summary": "Il 27/11 deflussi netti per 389 mln $, guidati da IBIT di BlackRock (−327,2 mln $); in deflusso 5 fondi su 12.",
-      "why": "La domanda istituzionale continua a ritirarsi: senza un'inversione dei flussi i rimbalzi di BTC restano fragili.",
-      "sources": [
-        {
-          "title": "Bitcoin ETF Flow",
-          "href": "https://farside.co.uk/btc/",
-          "site": "Farside"
+          "title": "Crypto may have grown up, but the Trump token crash shows a Wild West flavor remains",
+          "href": "https://www.cnbc.com/2026/12/01/crypto-may-have-grown-up-but-the-trump-token-crash-shows-a-wild-west-flavor-remains-.html",
+          "site": "CNBC"
         },
         {
-          "title": "Spot Bitcoin ETFs lose $389.03 million",
-          "href": "https://www.tokenpost.com/news/investing/64033",
-          "site": "TokenPost"
+          "title": "Lenders squeezed as $105 million World Liberty-linked crypto pool runs dry",
+          "href": "https://www.cnbc.com/2026/11/30/world-liberty-crypto-pool-lender-withdrawal-crunch.html",
+          "site": "CNBC"
+        },
+        {
+          "title": "S&P 500, Nasdaq climb as AI trade surges to begin December trading",
+          "href": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html",
+          "site": "CNBC"
         }
       ]
     },
     {
-      "id": "regolamentazione",
+      "id": "btc-etf",
       "sectors": [
         "crypto"
       ],
-      "title": "SEC sotto pressione sulle nuove regole crypto",
-      "summary": "Senatori democratici chiedono il ritiro della proposta SEC sulla regolamentazione dei crypto-asset e dell'esenzione per le piattaforme di azioni tokenizzate; Circle chiede che le stablecoin conformi al GENIUS Act siano trattate come cassa.",
-      "why": "Il quadro normativo USA su stablecoin e tokenizzazione resta incerto: le norme di licenza del Tesoro sono ancora proposte.",
+      "title": "BTC sotto 60.000 $, ETF in uscita per il 10° giorno",
+      "summary": "Stamattina BTC a 59.786,65 $ (−1,38% in 24 ore), ETH intorno a 1.667 $. ETF spot bitcoin USA −314,4 mln $ il 1/12, guidati da IBIT (−398,4 mln $). Novembre è stato il mese peggiore per BTC dal 2022.",
+      "why": "Flussi istituzionali ancora negativi: i rimbalzi restano senza supporto finché gli ETF non tornano in ingresso.",
       "sources": [
         {
-          "title": "Senate Democrats Seek SEC Withdrawals",
-          "href": "https://www.tokenpost.com/news/regulation/64078",
-          "site": "TokenPost"
-        },
-        {
-          "title": "Circle Urges SEC to Ease Stablecoin Rules in Crypto Fundraising Proposal",
-          "href": "https://finance.yahoo.com/markets/crypto/articles/circle-urges-sec-ease-stablecoin-155100704.html",
+          "title": "Bitcoin USD (BTC-USD) Price History",
+          "href": "https://finance.yahoo.com/quote/BTC-USD/history/?p=BTC-USD",
           "site": "Yahoo Finance"
+        },
+        {
+          "title": "Ethereum Historical Data",
+          "href": "https://www.investing.com/crypto/ethereum/historical-data",
+          "site": "Investing.com"
+        },
+        {
+          "title": "BlackRock's IBIT sheds $398.4 million as spot Bitcoin ETFs post 10th straight outflow",
+          "href": "https://www.tokenpost.com/news/investing/66654",
+          "site": "TokenPost"
         }
       ]
     }
   ],
   "rumors": [
     {
-      "title": "PMI ufficiale Cina di novembre",
-      "detail": "Circolano letture (49,6) da siti non ufficiali, con dati di confronto discordanti; il dato NBS è in calendario lunedì 30/11.",
+      "title": "Partecipazione pubblica USA in Nvidia",
+      "detail": "Semafor riferisce che l'idea di Trump va presa sul serio, ma non è stata discussa con l'azienda. Nessuna proposta formale.",
       "sectors": [
+        "tech",
         "azionario"
       ]
     },
     {
-      "title": "Pressioni USA su Venezuela e Iraq per lasciare l'OPEC",
-      "detail": "Notizia rilanciata su X, non confermata da fonti ufficiali in questa ricerca.",
+      "title": "Trump: nessun accordo con l'Iran",
+      "detail": "Sintesi di notizie su X riporta che Trump avrebbe escluso un accordo con Teheran e che il presidente del Parlamento iraniano avrebbe minacciato di rendere costoso un blocco di Hormuz. Da confermare con fonti primarie.",
       "sectors": [
         "energia"
       ]
     },
     {
-      "title": "Livelli tecnici di BTC",
-      "detail": "Opinioni di analisti su X: supporto 57.000 $, resistenza 62.000 $, possibile discesa a 52.000 $. Indice Fear & Greed a 10 secondo post su X.",
+      "title": "SpaceX userebbe fuel cell Bloom per 4,3 GW",
+      "detail": "Notizia Bloomberg basata su un documento depositato che non conferma un ordine; tempi e prezzi non resi noti.",
       "sectors": [
-        "crypto"
+        "energia",
+        "tech"
       ]
     },
     {
-      "title": "Fed più vicina a una svolta accomodante",
-      "detail": "Tesi di alcuni trader su X, in contrasto con il rialzo del 9/12 prezzato al 99% dal mercato.",
+      "title": "Future Nasdaq 100 in calo nella notte",
+      "detail": "Post su X parlano di future Nasdaq 100 in calo di circa lo 0,7% in nottata, tra 27.270 e 27.540 punti. Dato non verificato su fonte ufficiale.",
       "sectors": [
-        "azionario"
+        "azionario",
+        "tech"
+      ]
+    },
+    {
+      "title": "Noleggio GPU Nvidia: prezzi in calo del 30-40%",
+      "detail": "Sintesi su X: cali nei contratti pluriennali per B200/B300 dopo le cancellazioni nel Sud-est asiatico legate ai controlli export. Fonte primaria non verificata.",
+      "sectors": [
+        "tech"
       ]
     }
   ],
   "agenda": [
     {
-      "title": "Domenica 29 novembre — Riunione OPEC+ (online)",
-      "detail": "Attesa la conferma dei target invariati nel 1° trimestre 2027 e la discussione sulle baseline 2027."
+      "title": "Mercoledì 2 dicembre — ADP occupazione privata USA (novembre)",
+      "detail": "Ore 14:15 ora di Roma; consenso +80.000 dopo +86.000 a ottobre (XTB). Poi scorte di petrolio EIA."
     },
     {
-      "title": "Domenica 29 novembre — Elezioni anticipate in Spagna",
-      "detail": "Risultati in serata; effetti lunedì su Ibex, Bonos e spread BTP-Bund."
+      "title": "Giovedì 3 dicembre — Audizione pubblica di Jensen Huang al Senato",
+      "detail": "Commissione Banking: attesa volatilità su Nvidia e titoli AI."
     },
     {
-      "title": "Lunedì 30 novembre — PMI ufficiale Cina (NBS)",
-      "detail": "Primo segnale macro della settimana per l'Asia e le materie prime."
+      "title": "Mercoledì 9 dicembre — Riunione Fed",
+      "detail": "Prezzato un rialzo di 25 pb all'88-96%, con circa il 10% di probabilità per 50 pb."
     },
     {
-      "title": "Settimana 1-4 dicembre — PMI, inflazione e payroll",
-      "detail": "Martedì 1/12 PMI manifatturieri finali e inflazione flash dell'Eurozona; venerdì 4/12 payroll USA di novembre (consenso 90.000, disoccupazione 4,1%). Fed il 9/12, BCE il 17/12."
+      "title": "Dicembre — BCE e bando FER X",
+      "detail": "Mercato al 96% su un rialzo BCE a dicembre; il GSE comunicherà la data di apertura del primo bando FER X definitivo."
     }
   ],
   "homeTiles": [
@@ -634,36 +691,36 @@
   "sectors": {
     "azionario": {
       "title": "Azionario",
-      "lead": "Borse chiuse: restano le chiusure di venerdì (miglior settimana da oltre un anno a Wall Street, Milano +1,89%). Lunedì pesano voto spagnolo, OPEC+ e vendite sistematiche stimate da Goldman.",
+      "lead": "Borse in rialzo martedì grazie all'AI (Milano +1,30%, migliore d'Europa), ma il Treasury decennale sopra il 5% e i rialzi attesi da Fed e BCE frenano.",
       "kpiLabels": [
         "FTSE MIB",
         "Spread BTP-Bund",
-        "DAX",
-        "Stoxx 600",
-        "CAC 40",
         "S&P 500",
         "Nasdaq",
-        "Dow Jones"
+        "Dow Jones",
+        "Nikkei 225",
+        "Treasury 10 anni"
       ],
       "charts": [
         {
-          "heading": "Indici: ultime chiusure (ven 27/11)",
-          "caption": "Fonti: CNBC (USA), Borsa Italiana (FTSE MIB), Sharecast (Europa).",
+          "heading": "Indici: chiusure di martedì 1/12",
+          "caption": "Fonti: CNBC (USA), Borsa Italiana e QuiFinanza (Europa), Nikkei (chiusura 2/12).",
           "source": "indexMoves",
           "labels": [
             "Nasdaq",
             "FTSE MIB",
+            "FTSE 100",
+            "CAC 40",
             "S&P 500",
-            "Dow Jones",
-            "Stoxx 600",
             "DAX",
-            "CAC 40"
+            "Nikkei 225",
+            "Dow Jones"
           ],
           "emphasis": "none"
         },
         {
           "heading": "Piazza Affari: migliori e peggiori",
-          "caption": "Chiusura di venerdì 27/11. Fonte: MilanoFinanza.",
+          "caption": "Chiusura di martedì 1/12. Fonte: QuiFinanza.",
           "source": "italianMovers",
           "emphasis": "none"
         }
@@ -671,28 +728,32 @@
     },
     "tech": {
       "title": "Tech",
-      "lead": "Nvidia sotto la lente per i chip Blackwell in Cina; Google cerca altra capacità di calcolo; OpenAI e Apple in tribunale.",
+      "lead": "Rimbalzo AI: Nvidia +3% tra audizioni di Huang e ipotesi di quota pubblica; AMD +8%, Cerebras +19% con Nvidia.",
       "kpiLabels": [
         "Nasdaq",
         "S&P 500"
       ],
       "charts": [
         {
-          "heading": "Rimbalzo tech di venerdì 27/11",
-          "caption": "Chiusura 27/11. Fonti: CNBC, Bloomberg (Anthropic, quasi +11% a 91,88 $).",
+          "heading": "Titoli AI martedì 1/12",
+          "caption": "Variazioni approssimate riportate da CNBC.",
           "source": "indexMoves",
           "labels": [
-            "Anthropic",
+            "AMD",
+            "Palantir",
+            "Micron",
+            "Broadcom",
+            "Nvidia",
             "Nasdaq"
           ],
           "emphasis": "none"
         },
         {
           "heading": "Chip a Piazza Affari",
-          "caption": "Chiusura di venerdì 27/11. Fonte: MilanoFinanza.",
+          "caption": "Chiusura di martedì 1/12. Fonte: QuiFinanza.",
           "source": "italianMovers",
           "labels": [
-            "STMicroelectronics"
+            "Technoprobe"
           ],
           "emphasis": "none"
         }
@@ -700,7 +761,7 @@
     },
     "energia": {
       "title": "Energia",
-      "lead": "Oggi OPEC+; stoccaggi gas UE al minimo storico per fine novembre; PUN di domenica in calo a 203,27 €/MWh.",
+      "lead": "Hormuz spinge il Brent a ~95 $; TTF in calo a 83,74 €/MWh; PUN di oggi 261,15 €/MWh. Data center UE e bando FER X in primo piano.",
       "kpiLabels": [
         "Brent",
         "WTI",
@@ -710,28 +771,28 @@
       "charts": [
         {
           "heading": "Variazioni di petrolio e gas",
-          "caption": "Settlement di venerdì 27/11: Brent e WTI (CNBC; WTI rispetto a mercoledì), TTF ICE Endex (Agroprices).",
+          "caption": "Settlement di martedì 1/12: Brent e WTI (CNBC), TTF (Yahoo Finance).",
           "source": "indexMoves",
           "labels": [
-            "TTF",
+            "WTI",
             "Brent",
-            "WTI"
+            "TTF"
           ],
           "emphasis": "none"
         },
         {
           "heading": "PUN Italia, nazionale",
-          "caption": "€/MWh, 26-29 novembre 2026. Fonti: GME via A4Energie.",
+          "caption": "€/MWh. Fonte: GME via Bolin.",
           "source": "punZones",
-          "emphasis": 3,
+          "emphasis": 2,
           "kind": "level",
-          "note": "Il PUN di domenica scende a 203,27 €/MWh (−7,87% su sabato). I prezzi zonali Sud/Puglia non sono stati verificati."
+          "note": "Il PUN del 2/12 è circa 17 €/MWh sopra quello di ieri. I prezzi zonali Sud/Puglia non sono stati verificati."
         }
       ]
     },
     "crypto": {
       "title": "Crypto",
-      "lead": "BTC intorno a 59.400 $ ed ETH a 1.648 $ in un weekend di paura estrema; ultimo dato ETF (27/11): −389 mln $.",
+      "lead": "BTC sotto 60.000 $ dopo il rimbalzo di martedì; crisi WLFI/Dolomite contenuta; ETF in uscita per il 10° giorno.",
       "kpiLabels": [
         "Bitcoin",
         "Ethereum"
@@ -739,17 +800,16 @@
       "charts": [
         {
           "heading": "Variazione 24 ore",
-          "caption": "Exa markets, mattina del 29/11. Non è una chiusura ufficiale.",
+          "caption": "Yahoo Finance, ore 08:03 ora di Roma. Non è una chiusura ufficiale.",
           "source": "indexMoves",
           "labels": [
-            "Bitcoin",
-            "Ethereum"
+            "Bitcoin"
           ],
           "emphasis": "none"
         },
         {
           "heading": "Flussi ETF bitcoin",
-          "caption": "Flussi netti in milioni di dollari. Fonti: SoSoValue via crypto.news (24/11), Farside (25/11), Farside e TokenPost (27/11). Il 26/11 mercati USA chiusi.",
+          "caption": "Flussi netti in milioni di dollari, 1/12. Fonte: TokenPost/Blockchain.News. Flussi a 7 giorni: −1,84 mld $ (Coin365).",
           "source": "etfFlows",
           "emphasis": "none"
         }
